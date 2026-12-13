@@ -640,3 +640,18 @@ h2 { font-size: clamp(36px, 5vw, 72px); font-weight: 800; line-height: 1.02; let
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .js .rv, .js .flip { opacity: 1; transform: none; }
 }
+
+@media (max-width: 759px) {
+  .way-panel, .way-card, .way-vis, .calc-field, .calc-field input { min-width: 0; }
+  .way-panel { grid-template-columns: minmax(0, 1fr); }
+  .calc .head-row { gap: 8px; }
+  .calc .calc-title { font-size: 28px; }
+  .calc .lead { font-size: 15px; margin-top: 0; }
+  .calc .calc-fields, .calc .calc-out { margin-top: 14px; gap: 8px; }
+  .calc .calc-field { gap: 3px; }
+  .calc .calc-field span { font-size: 13px; }
+  .calc .calc-field input { font-size: 23px; padding: 3px 0; }
+  .calc .calc-stat { padding-block: 7px; }
+  .calc .calc-share { margin-top: 12px; font-size: 15px; }
+  .calc .calc-cta { margin-top: 12px; white-space: normal; }
+}

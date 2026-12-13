@@ -403,17 +403,17 @@
     const rub = (value) => `${Math.round(value).toLocaleString("ru-RU")} <span class="rub">₽</span>`;
     const read = (el, fallback) => {
       const value = Number(el && el.value);
-      return Number.isFinite(value) && value > 0 ? value : fallback;
+      return Number.isFinite(value) && value > 0 ? Math.max(Number(el.min), Math.floor(value)) : fallback;
     };
 
     /** «1 ученик», «2 ученика», «5 учеников» — счётная форма для подписи. */
     const studentsWord = (n) => {
       const tail = n % 100;
-      if (tail >= 11 && tail <= 14) return "учеников окупают";
+      if (tail >= 11 && tail <= 14) return "учеников";
       switch (n % 10) {
-        case 1: return "ученик окупает";
-        case 2: case 3: case 4: return "ученика окупают";
-        default: return "учеников окупают";
+        case 1: return "ученик";
+        case 2: case 3: case 4: return "ученика";
+        default: return "учеников";
       }
     };
 
@@ -429,10 +429,10 @@
     };
 
     const recalc = () => {
-      const contacts = read(inputs.contacts, 50);
-      const price = read(inputs.price, 700);
-      const fee = read(inputs.fee, 6000);
-      const months = read(inputs.months, 6);
+      const contacts = read(inputs.contacts, 35);
+      const price = 800;
+      const fee = read(inputs.fee, 7000);
+      const months = read(inputs.months, 4);
 
       const batchCost = contacts * price;
       const studentValue = fee * months;
@@ -443,7 +443,7 @@
       if (out.cost) out.cost.innerHTML = rub(batchCost);
       if (out.student) out.student.innerHTML = rub(studentValue);
       if (out.be) out.be.textContent = String(breakEven);
-      if (out.beLabel) out.beLabel.textContent = `${studentsWord(breakEven)} партию`;
+      if (out.beLabel) out.beLabel.textContent = `${studentsWord(breakEven)}`;
       if (out.percent) {
         // «1 ученик» звучит как рекламный трюк, а «2% от партии» — как
         // выполнимая задача. Показываем одно и то же двумя способами.
@@ -455,7 +455,7 @@
     };
 
     Object.values(inputs).forEach((el) => {
-      if (el) el.addEventListener("input", recalc);
+      if (el) { el.addEventListener("input", recalc); el.addEventListener("blur", () => { el.value = read(el, Number(el.defaultValue)); recalc(); }); }
     });
     recalc();
   }
