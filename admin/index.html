@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru" data-tema="a">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://5.180.27.140; script-src https://5.180.27.140; style-src https://5.180.27.140 'unsafe-inline'; font-src https://5.180.27.140; img-src data: 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Панель управления · Lead Fabric</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232F54EB'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://5.180.27.140/css/fonts.css">
+<link rel="stylesheet" href="https://5.180.27.140/css/base.css">
+<link rel="stylesheet" href="https://5.180.27.140/css/modules.css">
+<link rel="stylesheet" href="https://5.180.27.140/css/mobile.css">
+<link rel="stylesheet" href="https://5.180.27.140/css/live.css">
+</head>
+<body class="live-body">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9.5L4 20.5v-15z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-call" viewBox="0 0 24 24"><path d="M5.2 4h3.6l1.7 4.3-2.2 1.4a10.5 10.5 0 0 0 4.9 4.9l1.4-2.2 4.3 1.7v3.6a1.8 1.8 0 0 1-1.9 1.8A15.4 15.4 0 0 1 3.4 5.9 1.8 1.8 0 0 1 5.2 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 11.5L20 4l-5.5 16-3-6.5L4 11.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3.5l2 5.2 5.2 2-5.2 2-2 5.3-2-5.3-5.2-2 5.2-2 2-5.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M6 8h12l-3-3M18 16H6l3 3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4.2l8.8 15.3H3.2L12 4.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v4.2M12 16.8v.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19c.5-3.2 2.8-5 5.5-5s5 1.8 5.5 5M16 6a3.2 3.2 0 0 1 0 6.2M17.5 14.3c1.8.6 3 2.2 3.3 4.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V5M16 20v-8M21 20H3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5M12 7.8v.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  </defs>
+</svg>
+
+<header class="lv-top">
+  <span class="mark" aria-hidden="true"><svg><use href="#i-check"/></svg></span>
+  <b>Цифровой администратор</b>
+  <span class="lv-top-s">рабочая версия, этот компьютер</span>
+  <span class="lv-who" id="lv-who" hidden><span id="lv-who-t"></span><button type="button" class="lv-out" id="lv-logout">Выйти</button></span>
+</header>
+<p class="lv-status" id="live-status" role="status" hidden></p>
+
+<main>
+  <section class="lv-login card" id="live-login" hidden aria-labelledby="lg-h">
+    <h1 id="lg-h">Вход в окна школы</h1>
+    <p class="lg-t">Ключ доступа вам выдаёт владелец. Он именной: по нему программа сама знает, кто вы и какая у вас школа. Вкладка запоминает ключ только до закрытия.</p>
+    <form>
+      <label>Ключ доступа<input name="key" type="password" autocomplete="off" spellcheck="false" required></label>
+      <details class="lg-more"><summary>Учебная версия на одном компьютере</summary>
+        <p class="lg-t">Только если вы вошли общим ключом запуска: тогда имя и номер школы указываются здесь. С именным ключом эти поля не нужны.</p>
+        <label>Ваше имя<input name="staff" type="text" value="" autocomplete="off"></label>
+        <label>Номер школы<input name="school" type="number" min="1" value="2"></label>
+      </details>
+      <p class="lg-err" role="alert" hidden></p>
+      <button class="btn" type="submit">Войти</button>
+    </form>
+  </section>
+
+  <div id="live-app" hidden>
+  <label class="ct-sr" for="lv-tab-select" style="position:absolute;left:-9999px">Раздел</label><select class="lv-tab-select" id="lv-tab-select" aria-label="Раздел"></select>
+  <nav class="lv-tabs" role="tablist" aria-label="Разделы">
+    <button type="button" role="tab" class="lv-tab" data-pane="work" aria-selected="true">Работа</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="review" data-owner="1" aria-selected="false">Разбор бота</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="report" data-owner="1" aria-selected="false">Отчёт</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="checks" data-owner="1" aria-selected="false">Проверка</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="facts" aria-selected="false">Листок фактов</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="profile" data-owner="1" aria-selected="false">Помощник</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="sched" aria-selected="false">Расписание</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="ai" data-owner="1" aria-selected="false">ИИ</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="channels" data-owner="1" aria-selected="false">Каналы</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="import" aria-selected="false">Заявки из таблицы</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="log" data-owner="1" aria-selected="false">Журнал</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="access" data-owner="1" aria-selected="false">Доступ</button>
+  </nav>
+
+  <section class="lv-pane lv-wide" id="pane-review" hidden><h2>Разбор диалогов за неделю</h2><p>Последние 100 случаев. Передача сотруднику не всегда означает ошибку.</p><div id="review-list"></div></section>
+  <div class="lv-pane" id="pane-work">
+    <section class="lv-work-main" aria-labelledby="h-st">
+      <div class="lv-work-head">
+      <h2 id="h-st">Заявки и переписка</h2>
+      <details class="fm-note card nl-box" id="nl-box">
+        <summary>Добавить заявку</summary>
+        <form class="fm" id="nl-form" novalidate>
+          <p class="ob-note">Для тех, кто позвонил или пришёл в центр.</p>
+          <label for="nl-parent">Имя родителя</label><input id="nl-parent" name="parentName" type="text" maxlength="80" autocomplete="off">
+          <label for="nl-phone">Телефон</label><input id="nl-phone" name="phone" type="tel" inputmode="tel" maxlength="30" placeholder="+7 900 123-45-67" autocomplete="off">
+          <label for="nl-child">Имя ребёнка</label><input id="nl-child" name="childName" type="text" maxlength="80" autocomplete="off">
+          <label for="nl-age">Возраст ребёнка</label><input id="nl-age" name="childAge" type="number" min="0" max="18" inputmode="numeric">
+          <label for="nl-origin">Откуда заявка</label><select id="nl-origin" name="origin"><option value="call">Позвонили в центр</option><option value="walkin">Пришли в центр</option><option value="other">Другое</option></select>
+          <label for="nl-note">Что хотят (необязательно)</label><textarea id="nl-note" name="note" rows="2" maxlength="400"></textarea>
+          <p class="lv-msg" id="nl-msg" hidden></p>
+          <div class="fm-act"><button class="btn" type="submit">Добавить заявку</button></div>
+        </form>
+      </details>
+      </div>
+      <div id="st-root"></div>
+    </section>
+  </div>
+
+  <section class="lv-pane lv-wide" id="pane-report" hidden aria-labelledby="h-ow">
+    <h2 id="h-ow">Отчёт владельца</h2>
+    <div class="ow" id="ow-root"></div>
+  </section>
+
+  <div class="lv-pane lv-app" id="pane-checks" hidden>
+    <section class="lv-col" aria-labelledby="h-pc">
+      <h2 id="h-pc">Тестовый чат родителя</h2>
+      <p class="ob-note">Для проверки создавайте только вымышленные заявки. Они появятся во вкладке «Работа».</p>
+      <div class="phone"><div class="screen" id="pc-root"></div></div>
+    </section>
+    <section class="lv-col" aria-labelledby="h-ob">
+      <h2 id="h-ob">Исходящие сообщения</h2>
+      <p class="ob-note">Пока это пробный прогон: тексты проверяются по всем правилам и записываются сюда, а смс никуда не отправляются.</p>
+      <div class="ob" id="ob-root"></div>
+    </section>
+  </div>
+
+  <section class="lv-pane lv-form" id="pane-facts" hidden aria-labelledby="h-fc">
+    <h2 id="h-fc">Листок фактов школы</h2>
+    <p class="ob-note">Одна страница, по которой ИИ отвечает родителям. Чего в ней нет, того ИИ не говорит. Каждое сохранение – новая версия, прежние остаются.</p>
+    <div id="fc-root"></div>
+  </section>
+
+  <section class="lv-pane lv-form" id="pane-profile" hidden aria-labelledby="h-pr">
+    <h2 id="h-pr">Помощник: чей он и что делает</h2>
+    <p class="ob-note">Один и тот же помощник может работать администратором детского центра или помощником любой компании на её сайте. От выбора зависят правила, по которым он отвечает, и вид листка фактов. Что бы вы ни выбрали, он отвечает только по листку, выдуманные суммы и время не доходят до человека, а сомнение уходит сотруднику.</p>
+    <div id="pr-root"></div>
+  </section>
+
+  <section class="lv-pane lv-form" id="pane-sched" hidden aria-labelledby="h-sc">
+    <h2 id="h-sc">Расписание и места на пробное</h2>
+    <p class="ob-note">Сюда добавляются занятия, на которые можно записать на пробное. Администратор в окне сотрудника и ИИ видят только свободные места.</p>
+    <form class="fm fm-inline card" id="sc-form" novalidate>
+      <div><label for="sc-group">Группа</label><input id="sc-group" name="group" type="text" list="sc-groups" maxlength="80" placeholder="Рисование 4–5 лет" autocomplete="off"><datalist id="sc-groups"></datalist></div>
+      <div><label for="sc-date">Дата</label><input id="sc-date" name="date" type="date"></div>
+      <div><label for="sc-time">Время</label><input id="sc-time" name="time" type="time" value="17:00"></div>
+      <div><label for="sc-cap">Мест</label><input id="sc-cap" name="capacity" type="number" min="1" max="200" value="6"></div>
+      <div><label for="sc-rep">Повторять ещё раз (недель)</label><input id="sc-rep" name="repeat" type="number" min="0" max="26" value="0"></div>
+      <div class="fm-go"><button class="btn" type="submit">Добавить</button></div>
+    </form>
+    <p class="lv-msg" id="sc-msg" hidden></p>
+    <div id="sc-sync"></div>
+    <div id="sc-list"></div>
+  </section>
+
+  <section class="lv-pane lv-form" id="pane-ai" hidden aria-labelledby="h-ai">
+    <h2 id="h-ai">ИИ-администратор</h2>
+    <p class="ob-note">ИИ отвечает родителям только по листку фактов. Выдуманные суммы и время не доходят до родителя, а при любом сбое, лимите или сомнении вопрос уходит сотруднику. Пока ИИ выключен, всем отвечает человек. Ключи хранятся в базе зашифрованными и обратно не показываются.</p>
+    <div id="ai-root"></div>
+  </section>
+
+  <section class="lv-pane lv-form" id="pane-channels" hidden aria-labelledby="h-ch">
+    <h2 id="h-ch">Каналы: Telegram, ВКонтакте, WhatsApp и чат на сайте</h2>
+    <p class="ob-note">Родители пишут школе там, где им привычно, а переписка видна в окне сотрудника. Бот первым не пишет: он отвечает тем, кто написал сам, и напоминает записанным на пробное. Ключ канала хранится в базе зашифрованным и обратно не показывается.</p>
+    <div id="ch-root"></div>
+    <div id="sc-root"></div>
+    <div id="al-root"></div>
+  </section>
+
+  <section class="lv-pane lv-form" id="pane-import" hidden aria-labelledby="h-im">
+    <h2 id="h-im">Заявки из таблицы школы</h2>
+    <p class="ob-note">Запасной путь для школы без CRM: выгрузите таблицу в файл CSV (в Excel – «Сохранить как – CSV») и загрузите сюда. Обязателен столбец «Телефон»; остальные по желанию: имя ребёнка, возраст, родитель, дата, канал, направление, статус. Сначала проверка, ничего не записывается.</p>
+    <div class="fm card">
+      <label for="im-file">Файл таблицы (до 70 КБ)</label>
+      <input id="im-file" type="file" accept=".csv,text/csv">
+      <p class="lv-msg" id="im-msg" hidden></p>
+      <div class="fm-act"><button class="btn" type="button" id="im-check">Проверить</button></div>
+    </div>
+    <div id="im-report"></div>
+  </section>
+
+  <section class="lv-pane lv-form" id="pane-access" hidden aria-labelledby="h-ac">
+    <h2 id="h-ac">Доступ</h2>
+    <p class="ob-note">Каждому человеку – свой ключ: так в журнале видно, кто что сделал, а потерянный ключ можно отозвать, не меняя остальные. Владелец видит всё, включая ИИ, каналы, журнал и ключи; сотрудник – только рабочие окна. Сами ключи программа не хранит: в базе лежит только их отпечаток, поэтому показать ключ повторно нельзя.</p>
+    <div id="ac-root"></div>
+  </section>
+
+  <section class="lv-pane lv-form" id="pane-log" hidden aria-labelledby="h-lg">
+    <h2 id="h-lg">Журнал действий</h2>
+    <p class="ob-note">Кто входил, открывал переписку и телефон, что менял в заявках, листке и расписании. Записи не удаляются.</p>
+    <div id="lg-root"></div>
+  </section>
+  </div>
+</main>
+
+<script src="https://5.180.27.140/js/data.js"></script>
+<script src="https://5.180.27.140/js/core.js"></script>
+<script src="https://5.180.27.140/js/staff.js"></script>
+<script src="https://5.180.27.140/js/owner.js"></script>
+<script src="https://5.180.27.140/js/live.js"></script>
+<script src="https://5.180.27.140/js/live-admin.js"></script>
+<script src="https://5.180.27.140/js/live-boot.js"></script>
+</body>
+</html>
