@@ -41,7 +41,7 @@
   <span class="mark" aria-hidden="true"><svg><use href="#i-check"/></svg></span>
   <b>Цифровой администратор</b>
   <span class="lv-top-s">рабочая версия, этот компьютер</span>
-  <span class="lv-who" id="lv-who" hidden><span id="lv-who-t"></span><button type="button" class="lv-out" id="lv-logout">Выйти</button></span>
+  <span class="lv-who" id="lv-who" hidden><button type="button" class="btn btn-ghost" id="im-open">Импорт</button><span id="lv-who-t"></span><button type="button" class="lv-out" id="lv-logout">Выйти</button></span>
 </header>
 <p class="lv-status" id="live-status" role="status" hidden></p>
 
@@ -64,16 +64,16 @@
   <div id="live-app" hidden>
   <label class="ct-sr" for="lv-tab-select" style="position:absolute;left:-9999px">Раздел</label><select class="lv-tab-select" id="lv-tab-select" aria-label="Раздел"></select>
   <nav class="lv-tabs" role="tablist" aria-label="Разделы">
-    <button type="button" role="tab" class="lv-tab" data-pane="work" aria-selected="true">Работа</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="work" aria-selected="true">Заявки</button>
     <button type="button" role="tab" class="lv-tab" data-pane="review" data-owner="1" aria-selected="false">Разбор бота</button>
     <button type="button" role="tab" class="lv-tab" data-pane="report" data-owner="1" aria-selected="false">Отчёт</button>
     <button type="button" role="tab" class="lv-tab" data-pane="checks" data-owner="1" aria-selected="false">Проверка</button>
-    <button type="button" role="tab" class="lv-tab" data-pane="facts" aria-selected="false">Листок фактов</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="facts" aria-selected="false">О школе</button>
     <button type="button" role="tab" class="lv-tab" data-pane="profile" data-owner="1" aria-selected="false">Помощник</button>
-    <button type="button" role="tab" class="lv-tab" data-pane="sched" aria-selected="false">Расписание</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="sched" aria-selected="false">Настройка расписания</button>
     <button type="button" role="tab" class="lv-tab" data-pane="ai" data-owner="1" aria-selected="false">ИИ</button>
     <button type="button" role="tab" class="lv-tab" data-pane="channels" data-owner="1" aria-selected="false">Каналы</button>
-    <button type="button" role="tab" class="lv-tab" data-pane="import" aria-selected="false">Заявки из таблицы</button>
+    
     <button type="button" role="tab" class="lv-tab" data-pane="log" data-owner="1" aria-selected="false">Журнал</button>
     <button type="button" role="tab" class="lv-tab" data-pane="access" data-owner="1" aria-selected="false">Доступ</button>
   </nav>
@@ -162,8 +162,8 @@
     <div id="al-root"></div>
   </section>
 
-  <section class="lv-pane lv-form" id="pane-import" hidden aria-labelledby="h-im">
-    <h2 id="h-im">Заявки из таблицы школы</h2>
+  <dialog class="lv-form lv-import-dialog" id="pane-import" aria-labelledby="h-im">
+    <div class="lv-import-head"><h2 id="h-im">Импорт заявок</h2><button type="button" class="btn btn-ghost" id="im-close">Закрыть</button></div>
     <p class="ob-note">Запасной путь для школы без CRM: выгрузите таблицу в файл CSV (в Excel – «Сохранить как – CSV») и загрузите сюда. Обязателен столбец «Телефон»; остальные по желанию: имя ребёнка, возраст, родитель, дата, канал, направление, статус. Сначала проверка, ничего не записывается.</p>
     <div class="fm card">
       <label for="im-file">Файл таблицы (до 70 КБ)</label>
@@ -172,7 +172,7 @@
       <div class="fm-act"><button class="btn" type="button" id="im-check">Проверить</button></div>
     </div>
     <div id="im-report"></div>
-  </section>
+  </dialog>
 
   <section class="lv-pane lv-form" id="pane-access" hidden aria-labelledby="h-ac">
     <h2 id="h-ac">Доступ</h2>
