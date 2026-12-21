@@ -591,3 +591,16 @@
     priceWatcher.observe(priceSection);
   }
 })();
+
+// Загружаем демонстрационный чат только после открытия пользователем.
+(function(){
+  const toggle=document.getElementById('lf-chat-toggle'),panel=document.getElementById('lf-chat-panel'),frame=document.getElementById('lf-chat-frame'),close=document.getElementById('lf-chat-close');
+  if(!toggle||!panel||!frame||!close)return;
+  function show(open){
+    panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));
+    if(open){if(!frame.hasAttribute('src'))frame.src=frame.dataset.src;close.focus();}
+    else toggle.focus();
+  }
+  toggle.addEventListener('click',()=>show(panel.hidden));close.addEventListener('click',()=>show(false));
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!panel.hidden)show(false);});
+})();

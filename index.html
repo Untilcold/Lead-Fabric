@@ -30,7 +30,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="favicon.svg" />
   <link rel="preload" href="fonts/manrope-cyrillic-800.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=2026121301" />
+  <link rel="stylesheet" href="styles.css?v=2026122102" />
   <!-- Метка «скрипты работают»: блоки прячутся до появления на экране только
        при ней. Если скрипт не загрузится, страница останется видна целиком. -->
   <script>document.documentElement.classList.add("js");</script>
@@ -683,6 +683,16 @@
     <a class="btn" href="https://t.me/untilcold" target="_blank" rel="noopener">Написать в Telegram</a>
   </div>
 
-  <script src="script.js?v=2026121301"></script>
+  <div class="lf-chat" id="lf-chat">
+    <section class="lf-chat-panel" id="lf-chat-panel" aria-labelledby="lf-chat-title" hidden>
+      <header class="lf-chat-header">
+        <div><strong id="lf-chat-title">Демо цифрового администратора</strong><small>Пример чата Sport-Dream</small></div>
+        <button type="button" id="lf-chat-close" aria-label="Закрыть чат">×</button>
+      </header>
+      <iframe id="lf-chat-frame" data-src="https://lead-fabric.ru/chat/" title="Демонстрационный чат Sport-Dream" loading="lazy"></iframe>
+    </section>
+    <button class="lf-chat-toggle" id="lf-chat-toggle" type="button" aria-expanded="false" aria-controls="lf-chat-panel"><span aria-hidden="true">▤</span> Попробовать чат</button>
+  </div>
+  <script src="script.js?v=2026122102"></script>
 </body>
 </html>
