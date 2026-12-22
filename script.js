@@ -596,11 +596,17 @@
 (function(){
   const toggle=document.getElementById('lf-chat-toggle'),panel=document.getElementById('lf-chat-panel'),frame=document.getElementById('lf-chat-frame'),close=document.getElementById('lf-chat-close');
   if(!toggle||!panel||!frame||!close)return;
+  const invite=document.getElementById("lf-chat-invite");
+  function signal(){if(frame.contentWindow&&frame.src)frame.contentWindow.postMessage({type:"itf-chat-visibility",visible:!panel.hidden},new URL(frame.src).origin);}
+  function hideInvite(){if(invite)invite.hidden=true;try{sessionStorage.setItem("lf-chat-invite","1")}catch(e){}}
   function show(open){
     panel.hidden=!open;toggle.hidden=open;document.body.classList.toggle("lf-chat-open",open);toggle.setAttribute('aria-expanded',String(open));
-    if(open){if(!frame.hasAttribute('src'))frame.src=frame.dataset.src;close.focus();}
-    else toggle.focus();
+    if(open){hideInvite();if(!frame.hasAttribute('src'))frame.src=frame.dataset.src+'&page='+encodeURIComponent(location.origin+location.pathname);close.focus();} signal();
+    if(!open)toggle.focus();
   }
+  frame.addEventListener('load',signal);
+  document.getElementById('lf-chat-invite-open')?.addEventListener('click',()=>show(true));document.getElementById('lf-chat-invite-close')?.addEventListener('click',hideInvite);
+  setTimeout(()=>{if(!invite||!panel.hidden)return;try{if(sessionStorage.getItem('lf-chat-invite'))return;}catch(e){}invite.hidden=false;},15000);
   toggle.addEventListener('click',()=>show(panel.hidden));close.addEventListener('click',()=>show(false));
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!panel.hidden)show(false);});
 })();
