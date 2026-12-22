@@ -597,7 +597,7 @@
   const toggle=document.getElementById('lf-chat-toggle'),panel=document.getElementById('lf-chat-panel'),frame=document.getElementById('lf-chat-frame'),close=document.getElementById('lf-chat-close');
   if(!toggle||!panel||!frame||!close)return;
   function show(open){
-    panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));
+    panel.hidden=!open;toggle.hidden=open;document.body.classList.toggle("lf-chat-open",open);toggle.setAttribute('aria-expanded',String(open));
     if(open){if(!frame.hasAttribute('src'))frame.src=frame.dataset.src;close.focus();}
     else toggle.focus();
   }
