@@ -8,11 +8,11 @@
 <meta name="robots" content="noindex">
 <title>Панель управления · Lead Fabric</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232F54EB'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://5.180.27.140/css/fonts.css?v=d7fb814d7570">
-<link rel="stylesheet" href="https://5.180.27.140/css/base.css?v=d7fb814d7570">
-<link rel="stylesheet" href="https://5.180.27.140/css/modules.css?v=d7fb814d7570">
-<link rel="stylesheet" href="https://5.180.27.140/css/mobile.css?v=d7fb814d7570">
-<link rel="stylesheet" href="https://5.180.27.140/css/live.css?v=d7fb814d7570">
+<link rel="stylesheet" href="https://5.180.27.140/css/fonts.css?v=30eba8919f64">
+<link rel="stylesheet" href="https://5.180.27.140/css/base.css?v=30eba8919f64">
+<link rel="stylesheet" href="https://5.180.27.140/css/modules.css?v=30eba8919f64">
+<link rel="stylesheet" href="https://5.180.27.140/css/mobile.css?v=30eba8919f64">
+<link rel="stylesheet" href="https://5.180.27.140/css/live.css?v=30eba8919f64">
 </head>
 <body class="live-body">
 
@@ -47,11 +47,13 @@
 
 <main>
   <section class="lv-login card" id="live-login" hidden aria-labelledby="lg-h">
-    <h1 id="lg-h">Вход в окна школы</h1>
-    <p class="lg-t">Ключ доступа вам выдаёт владелец. Он именной: по нему программа сама знает, кто вы и какая у вас школа. Вкладка запоминает ключ только до закрытия.</p>
+    <h1 id="lg-h">Вход в Цифровой администратор</h1>
+    <p class="lg-t">Введите логин и пароль. После входа откроется ваша организация или список организаций, которыми вы управляете.</p>
     <form>
-      <label>Ключ доступа<input name="key" type="password" autocomplete="off" spellcheck="false" required></label>
+      <label>Логин<input name="login" autocomplete="username" spellcheck="false"></label>
+      <label>Пароль<input name="password" type="password" autocomplete="current-password"></label>
       <details class="lg-more"><summary>Учебная версия на одном компьютере</summary>
+        <label>Ключ учебного запуска<input name="key" type="password" autocomplete="off" spellcheck="false"></label>
         <p class="lg-t">Только если вы вошли общим ключом запуска: тогда имя и номер школы указываются здесь. С именным ключом эти поля не нужны.</p>
         <label>Ваше имя<input name="staff" type="text" value="" autocomplete="off"></label>
         <label>Номер школы<input name="school" type="number" min="1" value="2"></label>
@@ -179,7 +181,7 @@
 
   <section class="lv-pane lv-form" id="pane-access" hidden aria-labelledby="h-ac">
     <h2 id="h-ac">Доступ</h2>
-    <p class="ob-note">Каждому человеку – свой ключ: так в журнале видно, кто что сделал, а потерянный ключ можно отозвать, не меняя остальные. Владелец видит всё, включая ИИ, каналы, журнал и ключи; сотрудник – только рабочие окна. Сами ключи программа не хранит: в базе лежит только их отпечаток, поэтому показать ключ повторно нельзя.</p>
+    <p class="ob-note">Создайте каждому человеку отдельный логин и пароль. Владелец управляет своей организацией, сотрудник работает с заявками и личными уведомлениями.</p>
     <div id="ac-root"></div>
   </section>
 
@@ -191,12 +193,12 @@
   </div>
 </main>
 
-<script src="https://5.180.27.140/js/data.js?v=d7fb814d7570"></script>
-<script src="https://5.180.27.140/js/core.js?v=d7fb814d7570"></script>
-<script src="https://5.180.27.140/js/staff.js?v=d7fb814d7570"></script>
-<script src="https://5.180.27.140/js/owner.js?v=d7fb814d7570"></script>
-<script src="https://5.180.27.140/js/live.js?v=d7fb814d7570"></script>
-<script src="https://5.180.27.140/js/live-admin.js?v=d7fb814d7570"></script>
-<script src="https://5.180.27.140/js/live-boot.js?v=d7fb814d7570"></script>
+<script src="https://5.180.27.140/js/data.js?v=30eba8919f64"></script>
+<script src="https://5.180.27.140/js/core.js?v=30eba8919f64"></script>
+<script src="https://5.180.27.140/js/staff.js?v=30eba8919f64"></script>
+<script src="https://5.180.27.140/js/owner.js?v=30eba8919f64"></script>
+<script src="https://5.180.27.140/js/live.js?v=30eba8919f64"></script>
+<script src="https://5.180.27.140/js/live-admin.js?v=30eba8919f64"></script>
+<script src="https://5.180.27.140/js/live-boot.js?v=30eba8919f64"></script>
 </body>
 </html>
