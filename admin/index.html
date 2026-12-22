@@ -8,11 +8,11 @@
 <meta name="robots" content="noindex">
 <title>Панель управления · Lead Fabric</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232F54EB'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://5.180.27.140/css/fonts.css">
-<link rel="stylesheet" href="https://5.180.27.140/css/base.css">
-<link rel="stylesheet" href="https://5.180.27.140/css/modules.css">
-<link rel="stylesheet" href="https://5.180.27.140/css/mobile.css">
-<link rel="stylesheet" href="https://5.180.27.140/css/live.css">
+<link rel="stylesheet" href="https://5.180.27.140/css/fonts.css?v=d7fb814d7570">
+<link rel="stylesheet" href="https://5.180.27.140/css/base.css?v=d7fb814d7570">
+<link rel="stylesheet" href="https://5.180.27.140/css/modules.css?v=d7fb814d7570">
+<link rel="stylesheet" href="https://5.180.27.140/css/mobile.css?v=d7fb814d7570">
+<link rel="stylesheet" href="https://5.180.27.140/css/live.css?v=d7fb814d7570">
 </head>
 <body class="live-body">
 
@@ -72,6 +72,7 @@
     <button type="button" role="tab" class="lv-tab" data-pane="profile" data-owner="1" aria-selected="false">Помощник</button>
     <button type="button" role="tab" class="lv-tab" data-pane="sched" aria-selected="false">Настройка расписания</button>
     <button type="button" role="tab" class="lv-tab" data-pane="ai" data-owner="1" aria-selected="false">ИИ</button>
+    <button type="button" role="tab" class="lv-tab" data-pane="notifications" aria-selected="false">Уведомления</button>
     <button type="button" role="tab" class="lv-tab" data-pane="channels" data-owner="1" aria-selected="false">Каналы</button>
     
     <button type="button" role="tab" class="lv-tab" data-pane="log" data-owner="1" aria-selected="false">Журнал</button>
@@ -148,6 +149,8 @@
     <div id="sc-list"></div>
   </section>
 
+  <section class="lv-pane lv-form" id="pane-notifications" hidden><h2>Мои уведомления</h2><div id="notification-root"></div></section>
+
   <section class="lv-pane lv-form" id="pane-ai" hidden aria-labelledby="h-ai">
     <h2 id="h-ai">ИИ-администратор</h2>
     <p class="ob-note">ИИ отвечает родителям только по листку фактов. Выдуманные суммы и время не доходят до родителя, а при любом сбое, лимите или сомнении вопрос уходит сотруднику. Пока ИИ выключен, всем отвечает человек. Ключи хранятся в базе зашифрованными и обратно не показываются.</p>
@@ -188,12 +191,12 @@
   </div>
 </main>
 
-<script src="https://5.180.27.140/js/data.js"></script>
-<script src="https://5.180.27.140/js/core.js"></script>
-<script src="https://5.180.27.140/js/staff.js"></script>
-<script src="https://5.180.27.140/js/owner.js"></script>
-<script src="https://5.180.27.140/js/live.js"></script>
-<script src="https://5.180.27.140/js/live-admin.js"></script>
-<script src="https://5.180.27.140/js/live-boot.js"></script>
+<script src="https://5.180.27.140/js/data.js?v=d7fb814d7570"></script>
+<script src="https://5.180.27.140/js/core.js?v=d7fb814d7570"></script>
+<script src="https://5.180.27.140/js/staff.js?v=d7fb814d7570"></script>
+<script src="https://5.180.27.140/js/owner.js?v=d7fb814d7570"></script>
+<script src="https://5.180.27.140/js/live.js?v=d7fb814d7570"></script>
+<script src="https://5.180.27.140/js/live-admin.js?v=d7fb814d7570"></script>
+<script src="https://5.180.27.140/js/live-boot.js?v=d7fb814d7570"></script>
 </body>
 </html>
