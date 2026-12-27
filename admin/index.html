@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://5.180.27.140; script-src https://5.180.27.140; style-src https://5.180.27.140 'unsafe-inline'; font-src https://5.180.27.140; img-src data: 'self'; base-uri 'none'; form-action 'none'">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Панель управления · Lead Fabric</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232F54EB'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://5.180.27.140/css/fonts.css?v=1375793d640c">
-<link rel="stylesheet" href="https://5.180.27.140/css/base.css?v=1375793d640c">
-<link rel="stylesheet" href="https://5.180.27.140/css/modules.css?v=1375793d640c">
-<link rel="stylesheet" href="https://5.180.27.140/css/mobile.css?v=1375793d640c">
-<link rel="stylesheet" href="https://5.180.27.140/css/live.css?v=1375793d640c">
+<link rel="stylesheet" href="https://5.180.27.140/css/fonts.css?v=7c329c8654da">
+<link rel="stylesheet" href="https://5.180.27.140/css/base.css?v=7c329c8654da">
+<link rel="stylesheet" href="https://5.180.27.140/css/modules.css?v=7c329c8654da">
+<link rel="stylesheet" href="https://5.180.27.140/css/mobile.css?v=7c329c8654da">
+<link rel="stylesheet" href="https://5.180.27.140/css/live.css?v=7c329c8654da">
 </head>
 <body class="live-body">
 
@@ -64,7 +64,16 @@
   </section>
 
   <div id="live-app" hidden>
-  <label class="ct-sr" for="lv-tab-select" style="position:absolute;left:-9999px">Раздел</label><select class="lv-tab-select" id="lv-tab-select" aria-label="Раздел"></select>
+  <nav class="lv-mobile-nav" aria-label="Основные разделы">
+    <button type="button" data-mobile-pane="work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v12H9l-5 4V5Zm4 5h8m-8 3h6"/></svg>Заявки</button>
+    <button type="button" data-mobile-pane="visits"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM8 3v6m8-6v6M4 11h16m-11 5h6"/></svg>Визиты</button>
+    <button type="button" data-mobile-pane="report"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M8 16v-4m5 4V8m5 8v-6"/></svg>Отчёт</button>
+    <button type="button" id="lv-mobile-more" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h1m6.5 0h1m6.5 0h1"/></svg>Ещё</button>
+  </nav>
+  <dialog class="lv-mobile-menu" id="lv-mobile-menu" aria-labelledby="lv-mobile-menu-title">
+    <div class="lv-mobile-menu-head"><h2 id="lv-mobile-menu-title">Разделы</h2><form method="dialog"><button type="submit" aria-label="Закрыть">×</button></form></div>
+    <div id="lv-mobile-menu-items"></div>
+  </dialog>
   <nav class="lv-tabs" role="tablist" aria-label="Разделы">
     <button type="button" role="tab" class="lv-tab" data-pane="work" aria-selected="true">Заявки</button>
     <button type="button" role="tab" class="lv-tab" data-pane="review" data-owner="1" aria-selected="false">Разбор бота</button>
@@ -193,12 +202,12 @@
   </div>
 </main>
 
-<script src="https://5.180.27.140/js/data.js?v=1375793d640c"></script>
-<script src="https://5.180.27.140/js/core.js?v=1375793d640c"></script>
-<script src="https://5.180.27.140/js/staff.js?v=1375793d640c"></script>
-<script src="https://5.180.27.140/js/owner.js?v=1375793d640c"></script>
-<script src="https://5.180.27.140/js/live.js?v=1375793d640c"></script>
-<script src="https://5.180.27.140/js/live-admin.js?v=1375793d640c"></script>
-<script src="https://5.180.27.140/js/live-boot.js?v=1375793d640c"></script>
+<script src="https://5.180.27.140/js/data.js?v=7c329c8654da"></script>
+<script src="https://5.180.27.140/js/core.js?v=7c329c8654da"></script>
+<script src="https://5.180.27.140/js/staff.js?v=7c329c8654da"></script>
+<script src="https://5.180.27.140/js/owner.js?v=7c329c8654da"></script>
+<script src="https://5.180.27.140/js/live.js?v=7c329c8654da"></script>
+<script src="https://5.180.27.140/js/live-admin.js?v=7c329c8654da"></script>
+<script src="https://5.180.27.140/js/live-boot.js?v=7c329c8654da"></script>
 </body>
 </html>
